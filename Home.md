@@ -18,16 +18,16 @@ Car Trumps is a Windows Phone 8 example game demonstrating the use of the [Proxi
 
 The game starts when the players touch the phones together. A random hand is given to both players from the deck. Both players select a card and pick one statistic from it, and touch the devices together to compare the selections. Both players must select the same statistic. The winner gets the opponent's losing card. The game ends when either player runs out of cards.
 
-![Screenshot 1](https://raw.github.com/nokia-developer/car-trumps/master/doc/screenshots/car-trumps-card-view_small.png)&nbsp;
-![Screenshot 2](https://raw.github.com/nokia-developer/car-trumps/master/doc/screenshots/car-trumps-card-view.png)&nbsp;
-![Screenshot 3](https://raw.github.com/nokia-developer/car-trumps/master/doc/screenshots/car-trumps-comparison-view.png)&nbsp;
-![Screenshot 4](https://raw.github.com/nokia-developer/car-trumps/master/doc/screenshots/car-trumps-result-view.png)
+![Screenshot 1](https://raw.github.com/nokia-developer/car-trumps/master/doc/screenshots/car-trumps-main-view_small.png)&nbsp;
+![Screenshot 2](https://raw.github.com/nokia-developer/car-trumps/master/doc/screenshots/car-trumps-card-view_small.png)&nbsp;
+![Screenshot 3](https://raw.github.com/nokia-developer/car-trumps/master/doc/screenshots/car-trumps-comparison-view_small.png)&nbsp;
+![Screenshot 4](https://raw.github.com/nokia-developer/car-trumps/master/doc/screenshots/car-trumps-result-view_small.png)
 
 # Implementation
 
 ## Architecture
 
-![Architecture](https://raw.github.com/nokia-developer/car-trumps/master/doc/screenshots/architecture.png)
+![Architecture](https://raw.github.com/nokia-developer/car-trumps/master/doc/architecture.png)
 
 ### User interface
 
